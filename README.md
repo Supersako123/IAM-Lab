@@ -100,5 +100,5 @@ Configured and executed a recurring **Access Review** (`Q4 Finance Group Access 
 
 * **Zero-Gap Migration from Security Defaults:** Security Defaults and enforced Conditional Access policies cannot coexist. Building and validating policies in **Report-only** mode first—then disabling Security Defaults immediately before toggling policies **On**—prevents any window of unprotected sign-ins.
 * **Lockout Prevention:** Declined Entra ID's default prompt to exclude the active Global Administrator account from `CA01`/`CA02`, relying instead on the dedicated `Emergency Access Account` (`bg.emergency`) so daily admin accounts remain protected by MFA.
-* **Sign-In Log Ingestion Latency & UI Caching:** Entra ID sign-in logs are not real-time and typically incur a 5–15 minute ingestion delay.
+* **Sign-In Log Ingestion Latency:** Entra ID sign-in logs are not real-time and typically incur a 5–15 minute ingestion delay.
 * **Access Review Scope Pitfall:** Entra ID group Access Reviews default to **Guest users only**; switching the scope to **All users** is required to recertify internal employees.
